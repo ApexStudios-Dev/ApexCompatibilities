@@ -19,17 +19,17 @@ pluginManagement {
 
 dependencyResolutionManagement {
     versionCatalogs.create("libs") {
-        version("neoforge", "26.4.0.0-beta")
+        version("neoforge", "26.4.0.15-beta")
 
-        library("registree", "dev.apexstudios", "registree").version("26.4.2-beta-pr-48")
-        library("apexcore", "dev.apexstudios", "apexcore").version("26.4.3-beta-pr-108")
+        library("registree", "dev.apexstudios", "registree").version("26.4.4-beta-pr-48")
+        library("apexcore", "dev.apexstudios", "apexcore").version("26.4.5-beta-pr-108")
         bundle("apexcore", listOf("registree", "apexcore"))
 
-        library("itemresistance", "dev.apexstudios", "itemresistance").version("26.4.2-beta-pr-66")
-        library("infusedfoods", "dev.apexstudios", "infusedfoods").version("26.4.1-beta-pr-71")
-        library("fantasydice", "dev.apexstudios", "fantasydice").version("26.4.2-beta-pr-69")
+        library("itemresistance", "dev.apexstudios", "itemresistance").version("26.4.3-beta-pr-66")
+        library("infusedfoods", "dev.apexstudios", "infusedfoods").version("26.4.3-beta-pr-71")
+        library("fantasydice", "dev.apexstudios", "fantasydice").version("26.4.5-beta-pr-69")
 
-        version("fantasyfurniture", "26.4.2-beta-pr-148")
+        version("fantasyfurniture", "26.4.6-beta-pr-148")
         library("fantasyfurniture", "dev.apexstudios", "fantasyfurniture").versionRef("fantasyfurniture")
         library("fantasyfurniture_nordic", "dev.apexstudios", "fantasyfurniture_nordic").versionRef("fantasyfurniture")
         library("fantasyfurniture_venthyr", "dev.apexstudios", "fantasyfurniture_venthyr").versionRef("fantasyfurniture")
