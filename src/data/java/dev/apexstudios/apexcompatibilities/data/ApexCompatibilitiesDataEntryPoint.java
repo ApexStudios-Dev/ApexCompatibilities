@@ -11,6 +11,6 @@ import net.neoforged.neoforge.data.event.GatherDataEvent;
 @Mod(value = "apexcompatibilities", dist = Dist.CLIENT)
 public final class ApexCompatibilitiesDataEntryPoint {
     public ApexCompatibilitiesDataEntryPoint(IEventBus modBus) {
-        modBus.addListener(GatherDataEvent.Client.class, event -> event.createProvider(output -> ApexUtil.createMetadataProvider(output, Component.literal("ApexCompatibilities resources"), PackType.SERVER_DATA)));
+        modBus.addListener(GatherDataEvent.Client.class, event -> event.addProvider(output -> ApexUtil.createMetadataProvider(output, Component.literal("ApexCompatibilities resources"), PackType.SERVER_DATA)));
     }
 }
