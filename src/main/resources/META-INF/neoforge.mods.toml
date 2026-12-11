@@ -11,8 +11,6 @@ description = "Provides compatibility for various mods for all of ApexStudios' m
 bannerFile = "banner.png"
 iconFile = "icon.png"
 displayURL = "https://modrinth.com/mod/apexcore"
-rrv = "dev.apexstudios.apexcompatibilities.rrv.RrvServerPlugin"
-rrv_client = "dev.apexstudios.apexcompatibilities.rrv.RrvClientPlugin"
 
 [[dependencies.apexcompatibilities]]
 modId = "minecraft"
@@ -35,26 +33,12 @@ versionRange = "[32.0,33.0)"
 modrinth = "u6dRKJwZ"
 curseforge = "238222"
 [[dependencies.apexcompatibilities]]
-modId = "roughlyenoughitems"
-type = "optional"
-versionRange = "[26.4,27.1)"
-[dependencies.apexcompatibilities.mc-publish]
-modrinth = "nfn13YXA"
-curseforge = "310111"
-[[dependencies.apexcompatibilities]]
 modId = "jade"
 type = "optional"
 versionRange = "[26.4,27.1)"
 [dependencies.apexcompatibilities.mc-publish]
 modrinth = "nvQzSEkH"
 curseforge = "324717"
-[[dependencies.apexcompatibilities]]
-modId = "rrv"
-type = "optional"
-versionRange = "[9.0,10.0)"
-[dependencies.apexcompatibilities.mc-publish]
-modrinth = "5VolwT6c"
-curseforge = "1422317"
 
 [[dependencies.apexcompatibilities]]
 modId = "apexcore"
