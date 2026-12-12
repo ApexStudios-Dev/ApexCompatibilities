@@ -19,17 +19,17 @@ pluginManagement {
 
 dependencyResolutionManagement {
     versionCatalogs.create("libs") {
-        version("neoforge", "26.3.0.7-beta")
+        version("neoforge", "26.4.0.23-beta-pr-3833-datagen_modid")
 
-        library("registree", "dev.apexstudios", "registree").version("26.3.0")
-        library("apexcore", "dev.apexstudios", "apexcore").version("26.3.0")
+        library("registree", "dev.apexstudios", "registree").version("26.4.5-beta-pr-48")
+        library("apexcore", "dev.apexstudios", "apexcore").version("26.4.8-beta-pr-108")
         bundle("apexcore", listOf("registree", "apexcore"))
 
-        library("itemresistance", "dev.apexstudios", "itemresistance").version("26.3.0")
-        library("infusedfoods", "dev.apexstudios", "infusedfoods").version("26.3.0")
-        library("fantasydice", "dev.apexstudios", "fantasydice").version("26.3.0")
+        library("itemresistance", "dev.apexstudios", "itemresistance").version("26.4.5-beta-pr-66")
+        library("infusedfoods", "dev.apexstudios", "infusedfoods").version("26.4.5-beta-pr-71")
+        library("fantasydice", "dev.apexstudios", "fantasydice").version("26.4.7-beta-pr-69")
 
-        version("fantasyfurniture", "26.3.0")
+        version("fantasyfurniture", "26.4.8-beta-pr-148")
         library("fantasyfurniture", "dev.apexstudios", "fantasyfurniture").versionRef("fantasyfurniture")
         library("fantasyfurniture_nordic", "dev.apexstudios", "fantasyfurniture_nordic").versionRef("fantasyfurniture")
         library("fantasyfurniture_venthyr", "dev.apexstudios", "fantasyfurniture_venthyr").versionRef("fantasyfurniture")
@@ -39,19 +39,11 @@ dependencyResolutionManagement {
         library("fantasyfurniture_royal", "dev.apexstudios", "fantasyfurniture_royal").versionRef("fantasyfurniture")
         library("fantasyfurniture_decorations", "dev.apexstudios", "fantasyfurniture_decorations").versionRef("fantasyfurniture")
 
-        version("rei", "26.3.822")
-        library("rei", "me.shedaniel", "RoughlyEnoughItems-neoforge").versionRef("rei")
-        library("rei-api", "me.shedaniel", "RoughlyEnoughItems-api-neoforge").versionRef("rei")
-        library("rei-default-plugins", "me.shedaniel", "RoughlyEnoughItems-default-plugin-neoforge").versionRef("rei")
-        bundle("rei", listOf("rei-api", "rei-default-plugins"))
+        version("jei", "32.2.0.2")
+        library("jei-api", "mezz.jei", "jei-26.4-neoforge-api").versionRef("jei")
+        library("jei", "mezz.jei", "jei-26.4-neoforge").versionRef("jei")
 
-        version("jei", "31.7.0.42")
-        library("jei-api", "mezz.jei", "jei-26.3-neoforge-api").versionRef("jei")
-        library("jei", "mezz.jei", "jei-26.3-neoforge").versionRef("jei")
-
-        library("rrv", "cc.cassian.rrv", "reliable-recipe-viewer-neoforge").version("8.10.9+26.3")
-
-        library("jade", "maven.modrinth", "jade").version("26.3.1+neoforge")
+        library("jade", "maven.modrinth", "jade").version("26.4.1+neoforge")
     }
 }
 
